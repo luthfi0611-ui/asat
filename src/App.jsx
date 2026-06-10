@@ -24,13 +24,13 @@ function App() {
       </nav>
       <section className="flex flex-col items-center justify-center text-center px-6 py-24">
 
-        <div className="w-52 h-52 overflow-hidden border-4 border-amber-400 shadow-[0_0_25px_rgba(251,191,36,0.5)] rounded-[55%_45%_60%_40%/40%_60%_40%_60%]">
-          <img
-            src={heroImg}
-            alt="Foto Luthfi Novriansyah"
-            className="w-full h-full object-cover"
-          />
-        </div>
+       <div className="w-52 h-52 overflow-hidden border-4 border-amber-400 rounded-full">
+  <img
+    src={heroImg}
+    alt="Foto Luthfi Novriansyah"
+    className="w-full h-full object-cover"
+  />
+</div>
 
         <h1 className="text-5xl font-bold mt-10">
           Luthfi Novriansyah
