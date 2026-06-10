@@ -7,7 +7,7 @@ function App() {
 
       <nav className="flex justify-between items-center px-10 py-6 border-b border-zinc-800">
         <h1 className="font-bold text-2xl">
-          LN<span className="text-amber-400">.</span>
+          LN
         </h1>
 
         <ul className="flex gap-8 text-zinc-400">
