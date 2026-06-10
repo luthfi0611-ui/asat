@@ -33,7 +33,7 @@ function App() {
         </div>
 
         <h1 className="text-5xl font-bold mt-10">
-          Luthfi Novriandi
+          Luthfi Novriansyah
         </h1>
 
         <div className="mt-4 bg-zinc-900 border border-zinc-700 rounded-full px-5 py-2">
@@ -68,8 +68,7 @@ function App() {
           <a href="#">Instagram</a>
         </div>
       </footer>
-      
-
+    
     </div>
   );
 }
